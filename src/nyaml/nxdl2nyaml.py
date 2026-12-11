@@ -97,7 +97,7 @@ class _CommentedTreeBuilder(ET.TreeBuilder):
         self.end(COMMENT_TAG_END)
 
 
-def parse(filepath: str | os.PathLike[str]) -> tuple[list[str], ET._ElementTree]:
+def parse(filepath: str | os.PathLike[str]) -> tuple[list[str], ET._Element]:
     """Parse xml function.
 
     Construct parser function for modified tree builder for including modified TreeBuilder
